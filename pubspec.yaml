@@ -1,0 +1,31 @@
+name: flutter_wizard_kit
+description: A comprehensive Flutter package for multi-step form wizards with customizable steps, validation, and navigation controls.
+version: 1.0.0
+# TODO: Update these URLs when you create your GitHub repository
+# homepage: https://github.com/YOUR_USERNAME/flutter_wizard_kit
+# repository: https://github.com/YOUR_USERNAME/flutter_wizard_kit
+# issue_tracker: https://github.com/YOUR_USERNAME/flutter_wizard_kit/issues
+# documentation: https://github.com/YOUR_USERNAME/flutter_wizard_kit#readme
+topics:
+  - flutter
+  - wizard
+  - multi-step
+  - forms
+  - navigation
+
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_platform_widgets: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
